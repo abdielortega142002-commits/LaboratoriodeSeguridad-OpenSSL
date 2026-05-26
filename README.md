@@ -65,14 +65,9 @@ Ejemplo:
 
 ## 👨‍🏫 Autor
 
-**Irina Fong**  
-Docente de Programación  
+**Abdiel Ortega**  
+Facultad de Ingienerìa de Sistemas Computacionales
 Universidad Tecnológica de Panamá  
-
-📧 **Email:** irina.fong@utp.ac.pa  
-📧 **Email:** irinafong@gmail.com<br>
-🌐 **GitHub:**(https://github.com/Salomon2514)  
-
 
 ## 📖 Referencias
 
